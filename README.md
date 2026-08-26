@@ -76,6 +76,33 @@ This repository provides a deep dive into how JavaScript works under the hood. I
     4. Garbage Collection 
         1. Mark and Sweep algorithms
 7. [Interview Questions](./interview-questions/interview%20questions%20ask%20.md)
+    1. General Questions
+        1. What is the difference between the Call Stack and the Heap?
+        2. How does the Event Loop handle asynchronous operations?
+        3. What is Hoisting in JavaScript?
+        4. Explain the Scope Chain and Lexical Environment.
+        5. How does Garbage Collection work in JavaScript?
+        6. What are the different types of Execution Contexts?
+        7. What is the `this` keyword and how does its value change?
+        8. Explain the difference between Shallow Copy and Deep Copy.
+    2. JavaScript Engine & Runtime
+        1. What are the main components of a JavaScript Engine?
+        2. What is JIT (Just-In-Time) Compilation?
+        3. What is the difference between the JS Engine and the JS Runtime?
+        4. What are Web APIs, and are they part of JavaScript itself?
+        5. What is the difference between the Microtask Queue and the Macrotask Queue?
+    3. Execution Context & Scope
+        1. What happens during the two phases of an Execution Context?
+        2. What are the types of Scope in JavaScript?
+        3. What is the Temporal Dead Zone (TDZ)?
+        4. What is the difference between `call()`, `apply()`, and `bind()`?
+        5. Why does `this` never point to itself or the variable environment?
+        6. What is Method Borrowing in JavaScript?
+        7. What is Lexical Scope?
+    4. Memory Management
+        1. What are the two locations where JavaScript allocates memory?
+        2. What is the Mark-and-Sweep algorithm?
+        3. What can cause a memory leak in JavaScript?
 
 ## Resources
 
