@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" font-family="ui-sans-serif, system-ui, 'Segoe UI', sans-serif">
+  <title>Scope chain: variable lookup walks outward, never inward</title>
+  <rect width="800" height="440" rx="16" fill="#111113"/>
+  <text x="30" y="42" fill="#f7df1e" font-size="22" font-weight="700">Scope Chain — lookup walks outward</text>
+
+  <g font-family="ui-monospace, Consolas, monospace" font-size="15">
+    <!-- global -->
+    <rect x="30" y="64" width="740" height="300" rx="14" fill="#18181b" stroke="#52525b" stroke-width="2"/>
+    <text x="50" y="92" fill="#a1a1aa" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="600">Global scope</text>
+    <text x="620" y="92" fill="#e4e4e7">a = 1</text>
+    <!-- outer -->
+    <rect x="60" y="110" width="680" height="230" rx="12" fill="#1b2433" stroke="#3b82f6" stroke-width="2"/>
+    <text x="80" y="138" fill="#93c5fd" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="600">outer() scope</text>
+    <text x="620" y="138" fill="#e4e4e7">b = 2</text>
+    <!-- inner -->
+    <rect x="90" y="156" width="620" height="160" rx="10" fill="#2a2410" stroke="#f7df1e" stroke-width="2"/>
+    <text x="110" y="184" fill="#fde68a" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="600">inner() scope</text>
+    <text x="620" y="184" fill="#e4e4e7">c = 3</text>
+    <text x="110" y="260" fill="#e4e4e7">console.log(<tspan fill="#4ade80">c</tspan> + <tspan fill="#60a5fa">b</tspan> + <tspan fill="#f7df1e">a</tspan>)  <tspan fill="#71717a">// 6</tspan></text>
+  </g>
+
+  <!-- searching lens -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" dur="9s" repeatCount="indefinite"
+      values="250 255;600 180;600 180;300 255;300 255;600 180;600 134;600 134;345 255;345 255;600 180;600 134;600 88;600 88;250 255"
+      keyTimes="0;0.06;0.28;0.33;0.36;0.42;0.5;0.62;0.66;0.69;0.75;0.8;0.86;0.97;1"/>
+    <circle r="16" fill="none" stroke="#e4e4e7" stroke-width="3"/>
+    <path d="M11 11 L22 22" stroke="#e4e4e7" stroke-width="4" stroke-linecap="round"/>
+  </g>
+
+  <!-- found ticks -->
+  <g font-size="20" font-weight="700" fill="#4ade80">
+    <text x="690" y="186" opacity="0">✓<animate attributeName="opacity" dur="9s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.06;0.33"/></text>
+    <text x="690" y="140" opacity="0">✓<animate attributeName="opacity" dur="9s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.5;0.66"/></text>
+    <text x="690" y="94" opacity="0">✓<animate attributeName="opacity" dur="9s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.86;1"/></text>
+  </g>
+
+  <g font-size="15" fill="#a1a1aa">
+    <text x="30" y="396">Looking up c → found in inner() itself<animate attributeName="opacity" dur="9s" repeatCount="indefinite" calcMode="discrete" values="1;0" keyTimes="0;0.33"/></text>
+    <text x="30" y="396" opacity="0">Looking up b → not in inner() → found in outer()<animate attributeName="opacity" dur="9s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.33;0.66"/></text>
+    <text x="30" y="396" opacity="0">Looking up a → inner() → outer() → found in global<animate attributeName="opacity" dur="9s" repeatCount="indefinite" calcMode="discrete" values="0;1" keyTimes="0;0.66"/></text>
+  </g>
+  <text x="30" y="422" fill="#71717a" font-size="13">Scope is lexical: it depends on where code is written. Outer scopes can never see inner variables.</text>
+</svg>

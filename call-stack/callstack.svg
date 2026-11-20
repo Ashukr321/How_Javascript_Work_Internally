@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" font-family="ui-sans-serif, system-ui, 'Segoe UI', sans-serif">
+  <title>Call stack: frames are pushed and popped (LIFO)</title>
+  <rect width="800" height="420" rx="16" fill="#111113"/>
+  <text x="40" y="44" fill="#f7df1e" font-size="22" font-weight="700">Call Stack — last in, first out</text>
+
+  <!-- code -->
+  <rect x="40" y="70" width="400" height="150" rx="10" fill="#1c1c20" stroke="#2e2e33"/>
+  <rect x="48" y="146" width="384" height="28" rx="5" fill="#f7df1e" fill-opacity="0.18">
+    <animate attributeName="y" dur="6s" repeatCount="indefinite" calcMode="discrete"
+      values="146;118;90;118;146" keyTimes="0;0.167;0.333;0.583;0.75"/>
+  </rect>
+  <g font-family="ui-monospace, Consolas, monospace" font-size="16" fill="#e4e4e7">
+    <text x="60" y="110"><tspan fill="#c084fc">function</tspan> second() { <tspan fill="#c084fc">return</tspan> 2 }</text>
+    <text x="60" y="138"><tspan fill="#c084fc">function</tspan> first() { second() }</text>
+    <text x="60" y="166">first()</text>
+  </g>
+
+  <!-- captions -->
+  <g font-size="16" fill="#a1a1aa">
+    <text x="40" y="262">Global execution context is pushed first<animate attributeName="opacity" dur="6s" repeatCount="indefinite" calcMode="discrete" values="1;0" keyTimes="0;0.167"/></text>
+    <text x="40" y="262" opacity="0">first() is called → new frame pushed<animate attributeName="opacity" dur="6s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.167;0.333"/></text>
+    <text x="40" y="262" opacity="0">second() is called → pushed on top<animate attributeName="opacity" dur="6s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.333;0.583"/></text>
+    <text x="40" y="262" opacity="0">second() returns → popped off the top<animate attributeName="opacity" dur="6s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.583;0.75"/></text>
+    <text x="40" y="262" opacity="0">first() returns → popped; only global remains<animate attributeName="opacity" dur="6s" repeatCount="indefinite" calcMode="discrete" values="0;1" keyTimes="0;0.75"/></text>
+  </g>
+  <text x="40" y="300" fill="#71717a" font-size="14">Only the frame on top is running. Too many frames → "Maximum call stack size exceeded".</text>
+
+  <!-- stack -->
+  <text x="620" y="62" fill="#e4e4e7" font-size="16" font-weight="600" text-anchor="middle">Call Stack</text>
+  <path d="M490 80 V380 H750 V80" fill="none" stroke="#3f3f46" stroke-width="3"/>
+  <g font-family="ui-monospace, Consolas, monospace" font-size="16" text-anchor="middle">
+    <rect x="505" y="318" width="230" height="50" rx="8" fill="#27272a" stroke="#52525b"/>
+    <text x="620" y="349" fill="#e4e4e7">global()</text>
+
+    <g>
+      <animate attributeName="opacity" dur="6s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.14;0.18;0.73;0.77;1"/>
+      <animateTransform attributeName="transform" type="translate" dur="6s" repeatCount="indefinite" values="0 -60;0 -60;0 0;0 0;0 -60;0 -60" keyTimes="0;0.14;0.18;0.73;0.77;1"/>
+      <rect x="505" y="260" width="230" height="50" rx="8" fill="#3b2f0a" stroke="#f7df1e"/>
+      <text x="620" y="291" fill="#f7df1e">first()</text>
+    </g>
+    <g>
+      <animate attributeName="opacity" dur="6s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.31;0.35;0.56;0.6;1"/>
+      <animateTransform attributeName="transform" type="translate" dur="6s" repeatCount="indefinite" values="0 -60;0 -60;0 0;0 0;0 -60;0 -60" keyTimes="0;0.31;0.35;0.56;0.6;1"/>
+      <rect x="505" y="202" width="230" height="50" rx="8" fill="#0c2a3f" stroke="#60a5fa"/>
+      <text x="620" y="233" fill="#93c5fd">second()</text>
+    </g>
+  </g>
+  <text x="768" y="230" fill="#71717a" font-size="13" transform="rotate(90 768 230)" text-anchor="middle">push ↓ / pop ↑ at the top</text>
+</svg>

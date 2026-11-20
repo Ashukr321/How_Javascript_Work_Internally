@@ -43,6 +43,7 @@ This repository provides a deep dive into how JavaScript works under the hood. I
         1. Variable Environment
         2. [Scope Chain](./scope-chain/)
         3. [This Keyword](./this-keyword/)
+        4. No agrugument (array like object ) present inside GEC 
     2. [Execution Context](./execution-context/)
 6. Deep dive inside [Execution Context](./execution-context/)
     1. Variable Environment 
@@ -68,6 +69,7 @@ This repository provides a deep dive into how JavaScript works under the hood. I
         3. `bind()`
     
     1. Arguments keywords in Execution Context 
+        - it's array like object not exaclty array
     2. [Memory Management](./memory-management/) Life Cycle
         1. Memory Allocation 
             1. [Call Stack](./call-stack/)
@@ -75,6 +77,7 @@ This repository provides a deep dive into how JavaScript works under the hood. I
     3. Shallow copy and Deep copy 
     4. Garbage Collection 
         1. Mark and Sweep algorithms
+<<<<<<< HEAD
 7. [Interview Questions](./interview-questions/interview%20questions%20ask%20.md)
     1. General Questions
         1. What is the difference between the Call Stack and the Heap?
@@ -103,6 +106,12 @@ This repository provides a deep dive into how JavaScript works under the hood. I
         1. What are the two locations where JavaScript allocates memory?
         2. What is the Mark-and-Sweep algorithm?
         3. What can cause a memory leak in JavaScript?
+=======
+
+7. string interning :
+      store it string pool , ( heap memeory ) 
+8. [Interview Questions](./interview-questions/interview%20questions%20ask%20.md)
+>>>>>>> 0702839c208e0ae5d3b4b9e21c1bff2dc31b4113
 
 ## Resources
 
