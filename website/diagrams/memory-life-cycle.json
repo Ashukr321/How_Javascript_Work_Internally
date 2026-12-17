@@ -1,0 +1,15 @@
+{
+  "schema_version": 3,
+  "diagram_type": "lifecycle",
+  "meta": { "title": "Memory life cycle", "output": "memory-life-cycle.html", "legend": { "mode": "hidden" } },
+  "mainPath": ["allocation", "use", "deallocation"],
+  "states": [
+    { "id": "allocation", "type": "start", "label": "Allocation" },
+    { "id": "use", "type": "active", "label": "Use" },
+    { "id": "deallocation", "type": "success", "label": "Deallocation" }
+  ],
+  "transitions": [
+    { "from": "allocation", "to": "use" },
+    { "from": "use", "to": "deallocation" }
+  ]
+}

@@ -22,7 +22,20 @@ export default function Home() {
         </Link>
       )}
 
-      <div className="mt-14 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      <div role="group" aria-label="Mind map of all sections" tabIndex={0} className="mt-14 overflow-x-auto">
+        {["light", "dark"].map((theme) => (
+          // <object>, not <img>, so the links inside the SVG work.
+          <object
+            key={theme}
+            type="image/svg+xml"
+            data={`/diagrams/mind-map-${theme}.svg`}
+            aria-label="Mind map: each box opens that section"
+            className={`mx-auto max-w-none rounded-xl border border-line ${theme === "dark" ? "hidden dark:block" : "dark:hidden"}`}
+          />
+        ))}
+      </div>
+
+      <div className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {categories.map((cat) => (
           <section key={cat.slug} className="rounded-xl border border-line bg-panel p-5">
             <h2 className="font-semibold">{cat.title}</h2>

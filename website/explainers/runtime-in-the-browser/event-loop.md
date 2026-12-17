@@ -4,10 +4,20 @@ The event loop is the runtime's scheduler. When the call stack is empty, it deci
 
 In the browser, each turn looks roughly like this:
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="/website/public/diagrams/event-loop-dark.svg">
+  <img src="/website/public/diagrams/event-loop-light.svg" alt="One turn of the event loop: take one task, run all microtasks, render if it is time, then repeat">
+</picture>
+
+<details>
+<summary>Text version</summary>
+
 1. Take **one** task from the task queue (a timer, a click, a network callback) and run it until the call stack is empty.
 2. Run **all** microtasks (promise callbacks, `queueMicrotask`), including any added during this step.
 3. If it is time to render: run `requestAnimationFrame` callbacks, recalculate styles and layout, and paint.
 4. Repeat.
+
+</details>
 
 Running your whole script for the first time counts as the first task.
 

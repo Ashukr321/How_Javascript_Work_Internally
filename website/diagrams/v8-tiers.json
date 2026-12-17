@@ -1,0 +1,18 @@
+{
+  "schema_version": 3,
+  "diagram_type": "lifecycle",
+  "meta": { "title": "How V8 runs your code", "output": "v8-tiers.html", "legend": { "mode": "hidden" } },
+  "mainPath": ["parse", "ignition", "baseline", "turbofan"],
+  "states": [
+    { "id": "parse", "type": "start", "label": "Parse", "sublabel": "source to AST" },
+    { "id": "ignition", "type": "active", "label": "Ignition", "sublabel": "runs bytecode" },
+    { "id": "baseline", "type": "active", "label": "Sparkplug", "sublabel": "and Maglev" },
+    { "id": "turbofan", "type": "success", "label": "TurboFan", "sublabel": "optimizing compiler" }
+  ],
+  "transitions": [
+    { "from": "parse", "to": "ignition" },
+    { "from": "ignition", "to": "baseline", "label": "runs often" },
+    { "from": "baseline", "to": "turbofan", "label": "very hot" },
+    { "from": "turbofan", "to": "ignition", "label": "deoptimization" }
+  ]
+}

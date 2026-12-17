@@ -1,0 +1,34 @@
+<svg viewBox="0 0 580 400" data-reader-fit="intrinsic-height" data-lifecycle-layout="main-path-v3" role="img" lang="en" aria-labelledby="archify-diagram-title archify-diagram-description" data-preset="classic" data-quality-profile="standard" data-quality-gates="advisory" data-motion-choreography="walk" xmlns="http://www.w3.org/2000/svg" width="580" height="400" data-theme="light" data-archify-bake="static">
+        <title id="archify-diagram-title">Event loop</title>
+        <desc id="archify-diagram-description">A repeating cycle: Take one task, then Run all microtasks, then Render, if it is time, then back to the start.</desc>
+        <style>
+svg { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', monospace; }
+.c-grid { stroke: #e9edf2; fill: none; }
+.c-frontend { fill: rgba(34, 211, 238, 0.15); stroke: #0891b2; }
+.t-primary { fill: #111827; }
+.t-muted { fill: #5b6474; }
+svg[data-preset="classic"] .c-grid { stroke: transparent; }
+svg[data-preset="classic"][data-theme="light"] [data-node-id] &gt; rect:not(.c-mask) { filter: drop-shadow(0 1px 2px rgba(15, 23, 42, 0.045)) drop-shadow(0 6px 14px rgba(15, 23, 42, 0.055)); }
+svg[data-preset="classic"][data-theme="light"] [data-edge-from] { stroke-linecap: round; stroke-linejoin: round; }
+.a-emphasis { stroke: #059669; fill: none; }
+.m-emphasis { fill: #059669; }
+svg[data-theme="light"] { --bg: #f4f5f7; --grid: #e9edf2; --canvas-dot: #e2e7ec; --text: #111827; --text-muted: #5b6474; --text-dim: #9aa3b2; --text-faint: #6b7280; --panel: #ffffff; --panel-border: #e5e7eb; --lane-fill: rgba(248, 250, 252, 0.65); --lane-stroke: #cbd5e1; --arrow: #64748b; --arrow-emphasis: #059669; --arrow-security: #b43b57; --arrow-dashed: #6d4fc2; --edge-label: #5b6474; --mask: #ffffff; --frontend-fill: rgba(34, 211, 238, 0.15); --frontend-stroke: #0891b2; --backend-fill: rgba(52, 211, 153, 0.18); --backend-stroke: #059669; --database-fill: rgba(167, 139, 250, 0.2); --database-stroke: #7c3aed; --cloud-fill: rgba(251, 191, 36, 0.18); --cloud-stroke: #d97706; --security-fill: rgba(251, 113, 133, 0.15); --security-stroke: #e11d48; --messagebus-fill: rgba(251, 146, 60, 0.15); --messagebus-stroke: #ea580c; --external-fill: rgba(148, 163, 184, 0.18); --external-stroke: #64748b; --toolbar-bg: rgba(255, 255, 255, 0.92); --toolbar-border: #cbd5e1; --toolbar-text: #334155; --toolbar-hover: #ffffff; --toolbar-menu-bg: #ffffff; --reader-accent: #077f9c; }
+text[data-node-label] { font-size: 13px; }
+text.t-muted { font-size: 11px; }
+</style><rect class="archify-bake-background" x="0" y="0" width="580" height="400" fill="#f4f5f7"/><!-- Definitions -->
+        <defs>
+          <marker id="arrowhead-emphasis" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+            <polygon points="0 0, 10 3.5, 0 7" class="m-emphasis"/>
+          </marker>
+          <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+            <path d="M 40 0 L 0 0 0 40" class="c-grid" stroke-width="0.5"/>
+          </pattern>
+        </defs>
+        <!-- Background Grid -->
+        <rect width="100%" height="100%" fill="url(#grid)"/>
+        <!-- Composite phases -->
+        <!-- Transition paths -->
+        <!-- States -->
+        <!-- Transition labels -->
+        <!-- Legend -->
+      <path data-edge-from="task" data-edge-to="microtasks" d="M 394.4 97.2 A 165 165 0 0 1 448.6 270.4" class="a-emphasis" stroke-width="1.8" marker-end="url(#arrowhead-emphasis)"/><path data-edge-from="microtasks" data-edge-to="render" d="M 403.3 344.9 A 165 165 0 0 1 176.7 344.9" class="a-emphasis" stroke-width="1.8" marker-end="url(#arrowhead-emphasis)"/><path data-edge-from="render" data-edge-to="task" d="M 131.4 270.4 A 165 165 0 0 1 185.6 97.2" class="a-emphasis" stroke-width="1.8" marker-end="url(#arrowhead-emphasis)"/><g data-node-id="task"><rect x="185" y="26" width="210" height="68" rx="8" class="c-frontend" stroke-width="1.5"/><text x="290" text-anchor="middle" y="57" data-node-label="" class="t-primary" font-weight="600">1. Take one task</text><text x="290" text-anchor="middle" y="77" class="t-muted">run until stack is empty</text></g><g data-node-id="microtasks"><rect x="327.8941916244324" y="273.5" width="210" height="68" rx="8" class="c-frontend" stroke-width="1.5"/><text x="432.8941916244324" text-anchor="middle" y="304.5" data-node-label="" class="t-primary" font-weight="600">2. Run all microtasks</text><text x="432.8941916244324" text-anchor="middle" y="324.5" class="t-muted">including any added</text></g><g data-node-id="render"><rect x="42.10580837556765" y="273.50000000000006" width="210" height="68" rx="8" class="c-frontend" stroke-width="1.5"/><text x="147.10580837556765" text-anchor="middle" y="304.50000000000006" data-node-label="" class="t-primary" font-weight="600">3. Render, if it is time</text><text x="147.10580837556765" text-anchor="middle" y="324.50000000000006" class="t-muted">styles, layout, paint</text></g><text x="290" y="225" text-anchor="middle" class="t-primary" font-size="18" font-weight="700">Event loop</text><text x="290" y="247" text-anchor="middle" class="t-muted">repeats</text></svg>

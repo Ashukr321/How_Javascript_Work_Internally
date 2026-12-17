@@ -4,6 +4,11 @@
 
 This repository provides a deep dive into how JavaScript works under the hood. It includes detailed diagrams (created using tldraw) and code examples.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./website/public/diagrams/mind-map-dark.svg">
+  <img src="./website/public/diagrams/mind-map-light.svg" alt="Mind map of the seven sections listed in the table of contents below">
+</picture>
+
 ## Table of Contents
 [How js work pdf ](./HOW%20JAVASCRIPT%20WORK%20INTERNALLY.pdf)
 
@@ -35,9 +40,21 @@ This repository provides a deep dive into how JavaScript works under the hood. I
 4. [Compilation and Interpreter Working Process](./javascript-engine/)
    1. compilation vs interpretation 
    2. jit (just in time process);
-   ```
+
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="./website/public/diagrams/jit-dark.svg">
+        <img src="./website/public/diagrams/jit-light.svg" alt="JIT flow: src, parsing, AST, compilation, execution, then recompile goes back to compilation">
+      </picture>
+
+      <details>
+      <summary>Text version</summary>
+
+      ```
       1.src -> parsing -> ast -> compilation -> execution  ( * again recompile go to compilation );
-    ```
+      ```
+
+      </details>
+
 5. [Call Stack Deep Dive](./call-stack/)
     1. [Global Execution Context](./execution-context/)
         1. Variable Environment
@@ -125,3 +142,7 @@ This repository provides a deep dive into how JavaScript works under the hood. I
 - [This Keyword](./this-keyword/)
 - [Memory Management](./memory-management/)
 - [Interview Questions](./interview-questions/interview%20questions%20ask%20.md)
+
+## Credits
+
+The flow diagrams and the mind map are made with [Archify](https://github.com/tt-a1i/archify) (Apache-2.0, see its [LICENSE](./website/public/diagrams/LICENSE) and [NOTICE](./website/public/diagrams/NOTICE)).

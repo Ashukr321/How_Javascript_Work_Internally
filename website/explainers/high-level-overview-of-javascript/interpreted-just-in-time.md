@@ -9,11 +9,21 @@ JavaScript is shipped as source text and must start quickly, so engines combine 
 
 ## How V8 runs your code
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="/website/public/diagrams/v8-tiers-dark.svg">
+  <img src="/website/public/diagrams/v8-tiers-light.svg" alt="How V8 runs your code: parse, Ignition, Sparkplug and Maglev, TurboFan, with deoptimization going back to Ignition">
+</picture>
+
+<details>
+<summary>Text version</summary>
+
 1. **Parse:** the source becomes an Abstract Syntax Tree (AST).
 2. **Ignition:** the interpreter turns the AST into bytecode and runs it, collecting type feedback as it goes.
 3. **Sparkplug and Maglev:** quick compilers for code that runs often.
 4. **TurboFan:** the optimizing compiler. It uses the type feedback to produce fast machine code for very hot functions.
 5. **Deoptimization:** if an assumption breaks (say a function that always got numbers now gets strings), V8 throws away the optimized code and goes back to bytecode.
+
+</details>
 
 ```js
 function add(a, b) {

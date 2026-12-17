@@ -1,0 +1,20 @@
+{
+  "schema_version": 3,
+  "diagram_type": "lifecycle",
+  "meta": { "title": "JIT: from source to execution", "output": "jit.html", "legend": { "mode": "hidden" } },
+  "mainPath": ["src", "parsing", "ast", "compilation", "execution"],
+  "states": [
+    { "id": "src", "type": "start", "label": "src" },
+    { "id": "parsing", "type": "active", "label": "Parsing" },
+    { "id": "ast", "type": "active", "label": "AST" },
+    { "id": "compilation", "type": "active", "label": "Compilation" },
+    { "id": "execution", "type": "success", "label": "Execution" }
+  ],
+  "transitions": [
+    { "from": "src", "to": "parsing" },
+    { "from": "parsing", "to": "ast" },
+    { "from": "ast", "to": "compilation" },
+    { "from": "compilation", "to": "execution" },
+    { "from": "execution", "to": "compilation", "label": "recompile" }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "diagram_type": "circle",
+  "title": "Event loop",
+  "steps": [
+    { "id": "task", "label": "Take one task", "sublabel": "run until stack is empty" },
+    { "id": "microtasks", "label": "Run all microtasks", "sublabel": "including any added" },
+    { "id": "render", "label": "Render, if it is time", "sublabel": "styles, layout, paint" }
+  ]
+}

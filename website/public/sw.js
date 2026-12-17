@@ -1,5 +1,5 @@
 const CACHE = "docs-v1";
-const STATIC = /^\/(_next\/static|icons|content)\//;
+const STATIC = /^\/(_next\/static|icons|content|diagrams)\//;
 
 self.addEventListener("install", (event) => {
   event.waitUntil(caches.open(CACHE).then((c) => c.add("/")));

@@ -1,0 +1,17 @@
+{
+  "schema_version": 3,
+  "diagram_type": "lifecycle",
+  "meta": { "title": "Non-blocking, step by step", "output": "async-callback.html", "legend": { "mode": "hidden" } },
+  "mainPath": ["call", "wait", "queue", "stack"],
+  "states": [
+    { "id": "call", "type": "start", "label": "Async API call", "sublabel": "setTimeout, fetch" },
+    { "id": "wait", "type": "external", "label": "Runtime waits", "sublabel": "off main thread" },
+    { "id": "queue", "type": "waiting", "label": "Callback queue", "sublabel": "work is done" },
+    { "id": "stack", "type": "success", "label": "Call stack", "sublabel": "callback runs" }
+  ],
+  "transitions": [
+    { "from": "call", "to": "wait" },
+    { "from": "wait", "to": "queue" },
+    { "from": "queue", "to": "stack", "label": "stack empty" }
+  ]
+}
