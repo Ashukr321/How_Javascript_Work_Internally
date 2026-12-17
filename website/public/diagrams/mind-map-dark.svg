@@ -58,32 +58,36 @@ svg[data-node-ui][data-preset="editorial"] :is([data-graph-role="structural-fram
         <!-- Boundaries (behind everything) -->
         <!-- Connection paths (before components for correct z-order) -->
         <g data-graph-role="automatic-crossover" style="--step:0">
-          <path data-graph-role="automatic-crossover-underlay" d="M 380 226 L 333 226 Q 325 226 325 218 L 325 102 Q 325 94 317 94 L 270 94" fill="none" stroke="#0f172a" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
-          <path data-edge-from="root" data-edge-to="high-level-overview-of-javascript" data-edge-key="0" data-composition-points="380,226;325,226;325,94;270,94" data-composition-crossover="halo" data-composition-independent="true" d="M 380 226 L 333 226 Q 325 226 325 218 L 325 102 Q 325 94 317 94 L 270 94" class="a-default" data-animate="edge" style="--step:0" stroke-width="1.5" marker-end="url(#arrowhead)"/>
+          <path data-graph-role="automatic-crossover-underlay" d="M 380 219 L 364 219 Q 356 219 356 211 L 356 72 Q 356 64 348 64 L 270 64" fill="none" stroke="#0f172a" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
+          <path data-edge-from="root" data-edge-to="high-level-overview-of-javascript" data-edge-key="0" data-composition-points="380,219;356,219;356,64;270,64" data-composition-crossover="halo" data-composition-independent="true" d="M 380 219 L 364 219 Q 356 219 356 211 L 356 72 Q 356 64 348 64 L 270 64" class="a-default" data-animate="edge" style="--step:0" stroke-width="1.5" marker-end="url(#arrowhead)"/>
         </g>
         <g data-graph-role="automatic-crossover" style="--step:1">
-          <path data-graph-role="automatic-crossover-underlay" d="M 380 240 L 270 240" fill="none" stroke="#0f172a" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
-          <path data-edge-from="root" data-edge-to="javascript-engine" data-edge-key="1" data-composition-points="380,240;270,240" data-composition-crossover="halo" data-composition-independent="true" d="M 380 240 L 270 240" class="a-default" data-animate="edge" style="--step:1" stroke-width="1.5" marker-end="url(#arrowhead)"/>
+          <path data-graph-role="automatic-crossover-underlay" d="M 380 233 L 333 233 Q 325 233 325 225 L 325 189 Q 325 181 317 181 L 270 181" fill="none" stroke="#0f172a" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
+          <path data-edge-from="root" data-edge-to="javascript-engine" data-edge-key="1" data-composition-points="380,233;325,233;325,181;270,181" data-composition-crossover="halo" data-composition-independent="true" d="M 380 233 L 333 233 Q 325 233 325 225 L 325 189 Q 325 181 317 181 L 270 181" class="a-default" data-animate="edge" style="--step:1" stroke-width="1.5" marker-end="url(#arrowhead)"/>
         </g>
         <g data-graph-role="automatic-crossover" style="--step:2">
-          <path data-graph-role="automatic-crossover-underlay" d="M 380 254 L 333 254 Q 325 254 325 262 L 325 378 Q 325 386 317 386 L 270 386" fill="none" stroke="#0f172a" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
-          <path data-edge-from="root" data-edge-to="runtime-in-the-browser" data-edge-key="2" data-composition-points="380,254;325,254;325,386;270,386" data-composition-crossover="halo" data-composition-independent="true" d="M 380 254 L 333 254 Q 325 254 325 262 L 325 378 Q 325 386 317 386 L 270 386" class="a-default" data-animate="edge" style="--step:2" stroke-width="1.5" marker-end="url(#arrowhead)"/>
+          <path data-graph-role="automatic-crossover-underlay" d="M 380 247 L 333 247 Q 325 247 325 255 L 325 290 Q 325 298 317 298 L 270 298" fill="none" stroke="#0f172a" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
+          <path data-edge-from="root" data-edge-to="runtime-in-the-browser" data-edge-key="2" data-composition-points="380,247;325,247;325,298;270,298" data-composition-crossover="halo" data-composition-independent="true" d="M 380 247 L 333 247 Q 325 247 325 255 L 325 290 Q 325 298 317 298 L 270 298" class="a-default" data-animate="edge" style="--step:2" stroke-width="1.5" marker-end="url(#arrowhead)"/>
         </g>
         <g data-graph-role="automatic-crossover" style="--step:3">
-          <path data-graph-role="automatic-crossover-underlay" d="M 580 219 L 596 219 Q 604 219 604 211 L 604 72 Q 604 64 612 64 L 690 64" fill="none" stroke="#0f172a" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
-          <path data-edge-from="root" data-edge-to="compilation-and-interpreter-working-process" data-edge-key="3" data-composition-points="580,219;604,219;604,64;690,64" data-composition-crossover="halo" data-composition-independent="true" d="M 580 219 L 596 219 Q 604 219 604 211 L 604 72 Q 604 64 612 64 L 690 64" class="a-default" data-animate="edge" style="--step:3" stroke-width="1.5" marker-end="url(#arrowhead)"/>
+          <path data-graph-role="automatic-crossover-underlay" d="M 380 261 L 364 261 Q 356 261 356 269 L 356 407 Q 356 415 348 415 L 270 415" fill="none" stroke="#0f172a" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
+          <path data-edge-from="root" data-edge-to="compilation-and-interpreter-working-process" data-edge-key="3" data-composition-points="380,261;356,261;356,415;270,415" data-composition-crossover="halo" data-composition-independent="true" d="M 380 261 L 364 261 Q 356 261 356 269 L 356 407 Q 356 415 348 415 L 270 415" class="a-default" data-animate="edge" style="--step:3" stroke-width="1.5" marker-end="url(#arrowhead)"/>
         </g>
         <g data-graph-role="automatic-crossover" style="--step:4">
-          <path data-graph-role="automatic-crossover-underlay" d="M 580 233 L 627 233 Q 635 233 635 225 L 635 189 Q 635 181 643 181 L 690 181" fill="none" stroke="#0f172a" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
-          <path data-edge-from="root" data-edge-to="call-stack-deep-dive" data-edge-key="4" data-composition-points="580,233;635,233;635,181;690,181" data-composition-crossover="halo" data-composition-independent="true" d="M 580 233 L 627 233 Q 635 233 635 225 L 635 189 Q 635 181 643 181 L 690 181" class="a-default" data-animate="edge" style="--step:4" stroke-width="1.5" marker-end="url(#arrowhead)"/>
+          <path data-graph-role="automatic-crossover-underlay" d="M 580 219 L 596 219 Q 604 219 604 211 L 604 72 Q 604 64 612 64 L 690 64" fill="none" stroke="#0f172a" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
+          <path data-edge-from="root" data-edge-to="call-stack-deep-dive" data-edge-key="4" data-composition-points="580,219;604,219;604,64;690,64" data-composition-crossover="halo" data-composition-independent="true" d="M 580 219 L 596 219 Q 604 219 604 211 L 604 72 Q 604 64 612 64 L 690 64" class="a-default" data-animate="edge" style="--step:4" stroke-width="1.5" marker-end="url(#arrowhead)"/>
         </g>
         <g data-graph-role="automatic-crossover" style="--step:5">
-          <path data-graph-role="automatic-crossover-underlay" d="M 580 247 L 627 247 Q 635 247 635 255 L 635 290 Q 635 298 643 298 L 690 298" fill="none" stroke="#0f172a" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
-          <path data-edge-from="root" data-edge-to="deep-dive-inside-execution-context" data-edge-key="5" data-composition-points="580,247;635,247;635,298;690,298" data-composition-crossover="halo" data-composition-independent="true" d="M 580 247 L 627 247 Q 635 247 635 255 L 635 290 Q 635 298 643 298 L 690 298" class="a-default" data-animate="edge" style="--step:5" stroke-width="1.5" marker-end="url(#arrowhead)"/>
+          <path data-graph-role="automatic-crossover-underlay" d="M 580 233 L 627 233 Q 635 233 635 225 L 635 189 Q 635 181 643 181 L 690 181" fill="none" stroke="#0f172a" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
+          <path data-edge-from="root" data-edge-to="deep-dive-inside-execution-context" data-edge-key="5" data-composition-points="580,233;635,233;635,181;690,181" data-composition-crossover="halo" data-composition-independent="true" d="M 580 233 L 627 233 Q 635 233 635 225 L 635 189 Q 635 181 643 181 L 690 181" class="a-default" data-animate="edge" style="--step:5" stroke-width="1.5" marker-end="url(#arrowhead)"/>
         </g>
         <g data-graph-role="automatic-crossover" style="--step:6">
+          <path data-graph-role="automatic-crossover-underlay" d="M 580 247 L 627 247 Q 635 247 635 255 L 635 290 Q 635 298 643 298 L 690 298" fill="none" stroke="#0f172a" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
+          <path data-edge-from="root" data-edge-to="string-interning" data-edge-key="6" data-composition-points="580,247;635,247;635,298;690,298" data-composition-crossover="halo" data-composition-independent="true" d="M 580 247 L 627 247 Q 635 247 635 255 L 635 290 Q 635 298 643 298 L 690 298" class="a-default" data-animate="edge" style="--step:6" stroke-width="1.5" marker-end="url(#arrowhead)"/>
+        </g>
+        <g data-graph-role="automatic-crossover" style="--step:7">
           <path data-graph-role="automatic-crossover-underlay" d="M 580 261 L 596 261 Q 604 261 604 269 L 604 407 Q 604 415 612 415 L 690 415" fill="none" stroke="#0f172a" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
-          <path data-edge-from="root" data-edge-to="interview-questions" data-edge-key="6" data-composition-points="580,261;604,261;604,415;690,415" data-composition-crossover="halo" data-composition-independent="true" d="M 580 261 L 596 261 Q 604 261 604 269 L 604 407 Q 604 415 612 415 L 690 415" class="a-default" data-animate="edge" style="--step:6" stroke-width="1.5" marker-end="url(#arrowhead)"/>
+          <path data-edge-from="root" data-edge-to="interview-questions" data-edge-key="7" data-composition-points="580,261;604,261;604,415;690,415" data-composition-crossover="halo" data-composition-independent="true" d="M 580 261 L 596 261 Q 604 261 604 269 L 604 407 Q 604 415 612 415 L 690 415" class="a-default" data-animate="edge" style="--step:7" stroke-width="1.5" marker-end="url(#arrowhead)"/>
         </g>
         <!-- Components -->
         <g id="node-root" data-node-id="root" data-node-label="JavaScript" data-node-kind="cloud" data-node-sublabel="how it works internally" data-node-context="Architecture component">
@@ -93,42 +97,47 @@ svg[data-node-ui][data-preset="editorial"] :is([data-graph-role="structural-fram
         <text data-detail="context" x="480" y="254" class="t-muted" font-size="10.5" text-anchor="middle">how it works internally</text>
         </g>
         <a href="/overview" target="_top" aria-label="High Level Overview of JavaScript"><g id="node-high-level-overview-of-javascript" data-node-id="high-level-overview-of-javascript" data-node-label="High Level Overview" data-node-kind="frontend" data-node-sublabel="of JavaScript" data-node-context="Architecture component">
-          <rect x="30" y="60" width="240" height="68" rx="8" class="c-mask"/>
-          <rect x="30" y="60" width="240" height="68" rx="8" class="c-frontend" data-animate="node" style="--step:1" stroke-width="1.5"/>
-          <text data-node-label="" data-detail-anchor="" x="150" y="92" class="t-primary" font-size="14" font-weight="600" text-anchor="middle">High Level Overview</text>
-        <text data-detail="context" x="150" y="108" class="t-muted" font-size="10.5" text-anchor="middle">of JavaScript</text>
+          <rect x="30" y="30" width="240" height="68" rx="8" class="c-mask"/>
+          <rect x="30" y="30" width="240" height="68" rx="8" class="c-frontend" data-animate="node" style="--step:1" stroke-width="1.5"/>
+          <text data-node-label="" data-detail-anchor="" x="150" y="62" class="t-primary" font-size="14" font-weight="600" text-anchor="middle">High Level Overview</text>
+        <text data-detail="context" x="150" y="78" class="t-muted" font-size="10.5" text-anchor="middle">of JavaScript</text>
         </g></a>
         <a href="/javascript-engine/code-notes" target="_top" aria-label="JavaScript Engine"><g id="node-javascript-engine" data-node-id="javascript-engine" data-node-label="JavaScript Engine" data-node-kind="backend" data-node-context="Architecture component">
-          <rect x="30" y="206" width="240" height="68" rx="8" class="c-mask"/>
-          <rect x="30" y="206" width="240" height="68" rx="8" class="c-backend" data-animate="node" style="--step:2" stroke-width="1.5"/>
-          <text data-node-label="" x="150" y="244" class="t-primary" font-size="14" font-weight="600" text-anchor="middle">JavaScript Engine</text>
+          <rect x="30" y="147" width="240" height="68" rx="8" class="c-mask"/>
+          <rect x="30" y="147" width="240" height="68" rx="8" class="c-backend" data-animate="node" style="--step:2" stroke-width="1.5"/>
+          <text data-node-label="" x="150" y="185" class="t-primary" font-size="14" font-weight="600" text-anchor="middle">JavaScript Engine</text>
         </g></a>
         <a href="/runtime-in-the-browser/js-engine" target="_top" aria-label="Runtime in the Browser"><g id="node-runtime-in-the-browser" data-node-id="runtime-in-the-browser" data-node-label="Runtime in the Browser" data-node-kind="database" data-node-context="Architecture component">
-          <rect x="30" y="352" width="240" height="68" rx="8" class="c-mask"/>
-          <rect x="30" y="352" width="240" height="68" rx="8" class="c-database" data-animate="node" style="--step:3" stroke-width="1.5"/>
-          <text data-node-label="" x="150" y="390" class="t-primary" font-size="14" font-weight="600" text-anchor="middle">Runtime in the Browser</text>
+          <rect x="30" y="264" width="240" height="68" rx="8" class="c-mask"/>
+          <rect x="30" y="264" width="240" height="68" rx="8" class="c-database" data-animate="node" style="--step:3" stroke-width="1.5"/>
+          <text data-node-label="" x="150" y="302" class="t-primary" font-size="14" font-weight="600" text-anchor="middle">Runtime in the Browser</text>
         </g></a>
         <a href="/compilation-and-interpreter-working-process/compilation-vs-interpretation" target="_top" aria-label="Compilation and Interpreter Working Process"><g id="node-compilation-and-interpreter-working-process" data-node-id="compilation-and-interpreter-working-process" data-node-label="Compilation &amp; Interpreter" data-node-kind="messagebus" data-node-sublabel="working process" data-node-context="Architecture component">
-          <rect x="690" y="30" width="240" height="68" rx="8" class="c-mask"/>
-          <rect x="690" y="30" width="240" height="68" rx="8" class="c-messagebus" data-animate="node" style="--step:4" stroke-width="1.5"/>
-          <text data-node-label="" data-detail-anchor="" x="810" y="62" class="t-primary" font-size="12.8" font-weight="600" text-anchor="middle">Compilation &amp; Interpreter</text>
-        <text data-detail="context" x="810" y="78" class="t-muted" font-size="10.5" text-anchor="middle">working process</text>
+          <rect x="30" y="381" width="240" height="68" rx="8" class="c-mask"/>
+          <rect x="30" y="381" width="240" height="68" rx="8" class="c-messagebus" data-animate="node" style="--step:4" stroke-width="1.5"/>
+          <text data-node-label="" data-detail-anchor="" x="150" y="413" class="t-primary" font-size="12.8" font-weight="600" text-anchor="middle">Compilation &amp; Interpreter</text>
+        <text data-detail="context" x="150" y="429" class="t-muted" font-size="10.5" text-anchor="middle">working process</text>
         </g></a>
         <a href="/call-stack-deep-dive/code-notes" target="_top" aria-label="Call Stack Deep Dive"><g id="node-call-stack-deep-dive" data-node-id="call-stack-deep-dive" data-node-label="Call Stack" data-node-kind="security" data-node-sublabel="deep dive" data-node-context="Architecture component">
-          <rect x="690" y="147" width="240" height="68" rx="8" class="c-mask"/>
-          <rect x="690" y="147" width="240" height="68" rx="8" class="c-security" data-animate="node" style="--step:5" stroke-width="1.5"/>
-          <text data-node-label="" data-detail-anchor="" x="810" y="179" class="t-primary" font-size="14" font-weight="600" text-anchor="middle">Call Stack</text>
-        <text data-detail="context" x="810" y="195" class="t-muted" font-size="10.5" text-anchor="middle">deep dive</text>
+          <rect x="690" y="30" width="240" height="68" rx="8" class="c-mask"/>
+          <rect x="690" y="30" width="240" height="68" rx="8" class="c-security" data-animate="node" style="--step:5" stroke-width="1.5"/>
+          <text data-node-label="" data-detail-anchor="" x="810" y="62" class="t-primary" font-size="14" font-weight="600" text-anchor="middle">Call Stack</text>
+        <text data-detail="context" x="810" y="78" class="t-muted" font-size="10.5" text-anchor="middle">deep dive</text>
         </g></a>
         <a href="/deep-dive-inside-execution-context/variable-environment" target="_top" aria-label="Deep Dive Inside Execution Context"><g id="node-deep-dive-inside-execution-context" data-node-id="deep-dive-inside-execution-context" data-node-label="Execution Context" data-node-kind="frontend" data-node-sublabel="deep dive" data-node-context="Architecture component">
+          <rect x="690" y="147" width="240" height="68" rx="8" class="c-mask"/>
+          <rect x="690" y="147" width="240" height="68" rx="8" class="c-frontend" data-animate="node" style="--step:6" stroke-width="1.5"/>
+          <text data-node-label="" data-detail-anchor="" x="810" y="179" class="t-primary" font-size="14" font-weight="600" text-anchor="middle">Execution Context</text>
+        <text data-detail="context" x="810" y="195" class="t-muted" font-size="10.5" text-anchor="middle">deep dive</text>
+        </g></a>
+        <a href="/string-interning/string-interning" target="_top" aria-label="String Interning"><g id="node-string-interning" data-node-id="string-interning" data-node-label="String Interning" data-node-kind="backend" data-node-context="Architecture component">
           <rect x="690" y="264" width="240" height="68" rx="8" class="c-mask"/>
-          <rect x="690" y="264" width="240" height="68" rx="8" class="c-frontend" data-animate="node" style="--step:6" stroke-width="1.5"/>
-          <text data-node-label="" data-detail-anchor="" x="810" y="296" class="t-primary" font-size="14" font-weight="600" text-anchor="middle">Execution Context</text>
-        <text data-detail="context" x="810" y="312" class="t-muted" font-size="10.5" text-anchor="middle">deep dive</text>
+          <rect x="690" y="264" width="240" height="68" rx="8" class="c-backend" data-animate="node" style="--step:7" stroke-width="1.5"/>
+          <text data-node-label="" x="810" y="302" class="t-primary" font-size="14" font-weight="600" text-anchor="middle">String Interning</text>
         </g></a>
         <a href="/interview-questions/general-questions" target="_top" aria-label="Interview Questions"><g id="node-interview-questions" data-node-id="interview-questions" data-node-label="Interview Questions" data-node-kind="external" data-node-context="Architecture component">
           <rect x="690" y="381" width="240" height="68" rx="8" class="c-mask"/>
-          <rect x="690" y="381" width="240" height="68" rx="8" class="c-external" data-animate="node" style="--step:7" stroke-width="1.5"/>
+          <rect x="690" y="381" width="240" height="68" rx="8" class="c-external" data-animate="node" style="--step:8" stroke-width="1.5"/>
           <text data-node-label="" x="810" y="419" class="t-primary" font-size="14" font-weight="600" text-anchor="middle">Interview Questions</text>
         </g></a>
         <!-- Connection labels -->

@@ -4,21 +4,23 @@
   "meta": { "title": "How JavaScript Works Internally: mind map", "output": "mind-map.html", "viewBox": [960, 480], "legend": { "mode": "hidden" } },
   "components": [
     { "id": "root", "type": "cloud", "label": "JavaScript", "sublabel": "how it works internally", "pos": [380, 200], "size": [200, 80] },
-    { "id": "high-level-overview-of-javascript", "type": "frontend", "label": "High Level Overview", "sublabel": "of JavaScript", "pos": [30, 60], "size": [240, 68] },
-    { "id": "javascript-engine", "type": "backend", "label": "JavaScript Engine", "pos": [30, 206], "size": [240, 68] },
-    { "id": "runtime-in-the-browser", "type": "database", "label": "Runtime in the Browser", "pos": [30, 352], "size": [240, 68] },
-    { "id": "compilation-and-interpreter-working-process", "type": "messagebus", "label": "Compilation & Interpreter", "sublabel": "working process", "pos": [690, 30], "size": [240, 68] },
-    { "id": "call-stack-deep-dive", "type": "security", "label": "Call Stack", "sublabel": "deep dive", "pos": [690, 147], "size": [240, 68] },
-    { "id": "deep-dive-inside-execution-context", "type": "frontend", "label": "Execution Context", "sublabel": "deep dive", "pos": [690, 264], "size": [240, 68] },
+    { "id": "high-level-overview-of-javascript", "type": "frontend", "label": "High Level Overview", "sublabel": "of JavaScript", "pos": [30, 30], "size": [240, 68] },
+    { "id": "javascript-engine", "type": "backend", "label": "JavaScript Engine", "pos": [30, 147], "size": [240, 68] },
+    { "id": "runtime-in-the-browser", "type": "database", "label": "Runtime in the Browser", "pos": [30, 264], "size": [240, 68] },
+    { "id": "compilation-and-interpreter-working-process", "type": "messagebus", "label": "Compilation & Interpreter", "sublabel": "working process", "pos": [30, 381], "size": [240, 68] },
+    { "id": "call-stack-deep-dive", "type": "security", "label": "Call Stack", "sublabel": "deep dive", "pos": [690, 30], "size": [240, 68] },
+    { "id": "deep-dive-inside-execution-context", "type": "frontend", "label": "Execution Context", "sublabel": "deep dive", "pos": [690, 147], "size": [240, 68] },
+    { "id": "string-interning", "type": "backend", "label": "String Interning", "pos": [690, 264], "size": [240, 68] },
     { "id": "interview-questions", "type": "external", "label": "Interview Questions", "pos": [690, 381], "size": [240, 68] }
   ],
   "connections": [
     { "from": "root", "to": "high-level-overview-of-javascript", "fromSide": "left", "toSide": "right" },
     { "from": "root", "to": "javascript-engine", "fromSide": "left", "toSide": "right" },
     { "from": "root", "to": "runtime-in-the-browser", "fromSide": "left", "toSide": "right" },
-    { "from": "root", "to": "compilation-and-interpreter-working-process", "fromSide": "right", "toSide": "left" },
+    { "from": "root", "to": "compilation-and-interpreter-working-process", "fromSide": "left", "toSide": "right" },
     { "from": "root", "to": "call-stack-deep-dive", "fromSide": "right", "toSide": "left" },
     { "from": "root", "to": "deep-dive-inside-execution-context", "fromSide": "right", "toSide": "left" },
+    { "from": "root", "to": "string-interning", "fromSide": "right", "toSide": "left" },
     { "from": "root", "to": "interview-questions", "fromSide": "right", "toSide": "left" }
   ]
 }

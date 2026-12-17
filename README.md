@@ -6,7 +6,7 @@ This repository provides a deep dive into how JavaScript works under the hood. I
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./website/public/diagrams/mind-map-dark.svg">
-  <img src="./website/public/diagrams/mind-map-light.svg" alt="Mind map of the seven sections listed in the table of contents below">
+  <img src="./website/public/diagrams/mind-map-light.svg" alt="Mind map of the eight sections listed in the table of contents below">
 </picture>
 
 ## Table of Contents
@@ -94,8 +94,11 @@ This repository provides a deep dive into how JavaScript works under the hood. I
     3. Shallow copy and Deep copy 
     4. Garbage Collection 
         1. Mark and Sweep algorithms
-<<<<<<< HEAD
-7. [Interview Questions](./interview-questions/interview%20questions%20ask%20.md)
+
+7. string interning :
+      store it string pool , ( heap memeory ) 
+
+8. [Interview Questions](./interview-questions/interview%20questions%20ask%20.md)
     1. General Questions
         1. What is the difference between the Call Stack and the Heap?
         2. How does the Event Loop handle asynchronous operations?
@@ -123,12 +126,6 @@ This repository provides a deep dive into how JavaScript works under the hood. I
         1. What are the two locations where JavaScript allocates memory?
         2. What is the Mark-and-Sweep algorithm?
         3. What can cause a memory leak in JavaScript?
-=======
-
-7. string interning :
-      store it string pool , ( heap memeory ) 
-8. [Interview Questions](./interview-questions/interview%20questions%20ask%20.md)
->>>>>>> 0702839c208e0ae5d3b4b9e21c1bff2dc31b4113
 
 ## Resources
 
