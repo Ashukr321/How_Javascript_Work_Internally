@@ -7,6 +7,7 @@ import type { Nav } from "@/lib/content";
 import { SITE } from "@/lib/site";
 import Sidebar from "./Sidebar";
 import SearchDialog from "./SearchDialog";
+import ZoomControls from "./ZoomControls";
 
 const isTyping = (el: EventTarget | null) =>
   el instanceof HTMLElement && (el.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(el.tagName));
@@ -87,15 +88,18 @@ export default function DocsShell({ nav, children }: { nav: Nav; children: React
             {mod} K
           </kbd>
         </button>
-        <button
-          type="button"
-          onClick={toggleTheme}
-          aria-label="Toggle theme"
-          className="ml-auto rounded-md p-2 text-muted hover:bg-panel hover:text-foreground"
-        >
-          <Sun className="hidden size-4 dark:block" />
-          <Moon className="size-4 dark:hidden" />
-        </button>
+        <div className="ml-auto flex shrink-0 items-center gap-2">
+          <ZoomControls />
+          <button
+            type="button"
+            onClick={toggleTheme}
+            aria-label="Toggle theme"
+            className="rounded-md p-2 text-muted hover:bg-panel hover:text-foreground"
+          >
+            <Sun className="hidden size-4 dark:block" />
+            <Moon className="size-4 dark:hidden" />
+          </button>
+        </div>
       </header>
 
       <div className="flex">
@@ -135,7 +139,7 @@ export default function DocsShell({ nav, children }: { nav: Nav; children: React
           </nav>
         </div>
 
-        <main className="min-w-0 flex-1">{children}</main>
+        <main className="min-w-0 flex-1 wrap-break-word [zoom:var(--zoom,100%)]">{children}</main>
       </div>
 
       <SearchDialog nav={nav} open={searchOpen} onOpenChange={setSearchOpen} />

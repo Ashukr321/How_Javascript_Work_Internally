@@ -38,6 +38,9 @@ export const viewport: Viewport = {
 // Runs before paint so the saved theme never flashes. Dark is the default.
 const THEME_SCRIPT = `try{document.documentElement.classList.toggle("dark",localStorage.getItem("theme")!=="light")}catch(e){}`;
 
+// Runs before paint so the saved zoom never makes the page jump. Anything the controls can't produce is ignored.
+const ZOOM_SCRIPT = `try{var z=Number(localStorage.getItem("zoom"));if(z>=70&&z<=160&&z%10===0)document.documentElement.style.setProperty("--zoom",z+"%")}catch(e){}`;
+
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html
@@ -49,6 +52,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <Script id="theme" strategy="beforeInteractive">
           {THEME_SCRIPT}
         </Script>
+        {/* Not next/script: its beforeInteractive waits for the JS bundle, which is after first paint. */}
+        <script id="zoom" dangerouslySetInnerHTML={{ __html: ZOOM_SCRIPT }} />
         {children}
         <SwRegister />
       </body>
